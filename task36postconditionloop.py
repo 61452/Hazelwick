@@ -8,7 +8,7 @@ for i in range(10):
     guess=int(input("enter a guess: "))
     attempts = 1
 
-    if number <1 or guess > 100 and attempts < 10:
+    if number <1 or guess < 100 and attempts < 10:
         print("your guess was too high")
         attempts += 1
     elif number > guess and attempts < 10:
