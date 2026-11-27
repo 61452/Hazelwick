@@ -1,0 +1,3 @@
+temp=int(input("enter the temperature in celcius"))
+
+print (temp,"in farrenheit is", temp*9/5+32)
